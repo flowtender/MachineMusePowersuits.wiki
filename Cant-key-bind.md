@@ -1,1 +1,0 @@
-I have tried to key bind my plasma cannon and my flight control but it doesnt work. Can you tell me how to do it?
